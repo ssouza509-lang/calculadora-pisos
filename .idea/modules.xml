@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/CalculadoraPisos.iml" filepath="$PROJECT_DIR$/.idea/CalculadoraPisos.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/CalculodePisos.iml" filepath="$PROJECT_DIR$/.idea/CalculodePisos.iml" />
+>>>>>>> 3954e4a42f1da84feb932675221e610701f0df06
     </modules>
   </component>
 </project>
